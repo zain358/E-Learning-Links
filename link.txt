@@ -1,0 +1,19 @@
+npx create-react-app elearning-platform
+cd elearning-platform
+
+npm install -D tailwindcss postcss autoprefixer
+
+npx tailwindcss init -p
+
+
+npm install framer-motion
+
+content: [
+  "./src/**/*.{js,jsx,ts,tsx}",
+],
+(tailwind Config)
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+(index.css)
